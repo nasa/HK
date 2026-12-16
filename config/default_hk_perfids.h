@@ -20,8 +20,8 @@
  * @file
  *  Define HK Performance IDs
  */
-#ifndef HK_PERFIDS_H
-#define HK_PERFIDS_H
+#ifndef DEFAULT_HK_PERFIDS_H
+#define DEFAULT_HK_PERFIDS_H
 
 /**
  * \defgroup cfshkmissioncfg CFS Housekeeping Mission Configuration

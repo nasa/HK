@@ -19,6 +19,7 @@ set(HK_MISSION_CONFIG_FILE_LIST
   hk_msgdefs.h
   hk_msg.h
   hk_msgstruct.h
+  hk_perfids.h
   hk_tbldefs.h
   hk_tbl.h
   hk_tblstruct.h
